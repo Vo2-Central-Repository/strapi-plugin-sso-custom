@@ -85,11 +85,7 @@
     "styled-components": "^6.3.8"
   },
   "engines": {
-    "node": ">=18"
+    "node": "22.22.0"
   },
-  "packageManager": "pnpm@10.28.2",
-  "volta": {
-    "node": "22.22.0",
-    "pnpm": "10.28.2"
-  }
+  "packageManager": "pnpm@10.28.2"
 }

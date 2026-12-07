@@ -1,5 +1,9 @@
 # Strapi v5 - Plugin SSO Custom
 
+## Development
+
+Install [mise](https://mise.jdx.dev/), then run `mise trust` and `mise install` from the repository root. mise reads the Node.js and pnpm versions from `package.json`.
+
 ## Usage
 
 To configure the plugin, add your configuration to the plugin settings:
